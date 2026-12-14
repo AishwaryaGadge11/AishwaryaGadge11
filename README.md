@@ -1,30 +1,65 @@
 # 👋 Hi, I'm Aishwarya Gadge
 
-🚀 Fullstack Developer with 3 years of experience specializing in ,Nodejs ,postgresql,**ReactJS**, **MERN stack**, and UI/UX design.
+### 🚀 Full Stack Developer | React.js | Next.js | Node.js | Exploring GenAI
 
-💻 I love building responsive, accessible, and user-friendly web applications.
+I'm a Full Stack Developer with **3 years of experience** building responsive, scalable, and user-friendly web applications.
 
----
-
-### 🔧 Tech Stack
-
-**Frontend:**Nextjs, React, Redux, Tailwind CSS, Framer Motion, Zustand  
-**Backend:** Node.js, Express.js, MongoDB  
-**Others:** TypeScript, Socket.io, JWT, Figma, Git, Postman
+I enjoy working across the stack, from designing intuitive user interfaces to developing backend APIs and managing databases. I'm also exploring Generative AI and building AI-powered applications.
 
 ---
 
-### 📌 Projects
+### 🛠️ Tech Stack
 
-- 🔐 [MERN Auth System](https://github.com/AishwaryaGadge11/mern-auth) — OTP + password reset  
-- 🧠 [AI-Powered Blog App](https://github.com/AishwaryaGadge11/ai-blog-app) — Gemini + ImageKit  
-- 💬 [Chat App](https://github.com/AishwaryaGadge11/chat-app) — Real-time chat using Socket.IO
+**Frontend**
+- React.js, Next.js, Redux, Zustand
+- JavaScript, TypeScript
+- HTML5, CSS3, Tailwind CSS
+- Framer Motion
+
+**Backend**
+- Node.js, Express.js
+- REST APIs, Socket.IO
+- JWT Authentication
+
+**Databases**
+- PostgreSQL, MongoDB
+
+**AI & Tools**
+- Google Gemini API
+- Figma, Git, GitHub, Postman
+- VS Code, Cursor
 
 ---
 
-### 📫 Connect with me
+### 🚀 Featured Projects
 
-📧 aishwaryagadge14@gmail.com  
-🌐 [LinkedIn](https://linkedin.com/in/aishwarya-gadge11)  
-💻 [GitHub](https://github.com/AishwaryaGadge11)
+🔐 **[MERN Authentication System](https://github.com/AishwaryaGadge11/mern-auth)**  
+Authentication system with OTP verification and password reset functionality.
 
+🧠 **[AI-Powered Blog App](https://github.com/AishwaryaGadge11/ai-blog-app)**  
+AI-powered blog application integrating Google Gemini and ImageKit.
+
+💬 **[Real-Time Chat Application](https://github.com/AishwaryaGadge11/chat-app)**  
+Real-time messaging application built using Socket.IO.
+
+---
+
+### 🌱 Currently Learning
+- Generative AI and LLM Applications
+- Retrieval-Augmented Generation (RAG)
+- Python and FastAPI
+- Voice AI
+
+---
+
+### 🤝 Let's Connect
+
+📧 **Email:** aishwaryagadge14@gmail.com
+
+💼 **LinkedIn:** [aishwarya-gadge11](https://linkedin.com/in/aishwarya-gadge11)
+
+💻 **GitHub:** [AishwaryaGadge11](https://github.com/AishwaryaGadge11)
+
+---
+
+⭐ *Always curious, always learning, and always building something new.*
