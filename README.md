@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aishwarya Gadge
 
-🚀 Frontend Developer with 2+ years of experience specializing in **ReactJS**, **MERN stack**, and UI/UX design.
+🚀 Fullstack Developer with 3 years of experience specializing in ,Nodejs ,postgresql,**ReactJS**, **MERN stack**, and UI/UX design.
 
 💻 I love building responsive, accessible, and user-friendly web applications.
 
